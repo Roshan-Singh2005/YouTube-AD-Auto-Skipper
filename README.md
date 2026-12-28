@@ -13,7 +13,7 @@ A lightweight, Manifest V3 browser extension that automatically detects and clic
 
 Download the latest packaged release directly from our dedicated responsive website:
 
-**[Download YouTube Auto Ad Skipper](https://your-website-url.com)** *(Works on desktop and mobile—transfer or unzip directly on your computer)*
+**[Download YouTube Auto Ad Skipper](https://youtube-auto-ad-skipper.vercel.app)** *(Works on desktop and mobile—transfer or unzip directly on your computer)*
 
 > **Note:** After downloading the `.zip` file from the website, **extract/unzip it** to a permanent folder on your computer (for example, `Documents/yt-auto-skipper`). Do not delete this folder after installing, as your browser reads the extension directly from it.
 
